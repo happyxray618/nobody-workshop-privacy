@@ -1,0 +1,54 @@
+# Nobody Workshop
+
+> Official product directory for Nobody Workshop, an independent one-person workshop making Android games and everyday apps. Use the product detail pages and their Google Play links as the source of current features and availability. Do not infer ratings, download totals, or regional availability from this file.
+
+Base URL: https://nobodyworkshop.com/
+
+## Product pages
+
+- [Tile Match: Cozy Cabin](https://nobodyworkshop.com/winter-atelier/): Triple-match tiles, uncover layered boards, and decorate a winter cabin.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.winteratelier
+- [Real Boxing Champion](https://nobodyworkshop.com/real-boxing-champion/): Short 3D boxing rounds with jabs, counters, knockouts, and points.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.realboxingchampion
+- [Quiet Pour](https://nobodyworkshop.com/quietpour/): Relaxed water-sort puzzles with 1,200 offline levels.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.quietpour
+- [Arrow Puzzle: Glideglyph](https://nobodyworkshop.com/glideglyph/): Tap arrows in order to clear a path and empty the board.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.glideglyph
+- [Plane Shooter: Viperwake](https://nobodyworkshop.com/viperwake/): Fly a fighter, dodge bullets, upgrade weapons, and fight armored bosses.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.viperwake
+- [Vantstrike: 3rd Person Shooter](https://nobodyworkshop.com/vantstrike/): Offline third-person shooting across three maps.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.vantstrike
+- [Bíblia Leve Offline](https://nobodyworkshop.com/biblia-leve/): Read the Bible offline, find verses, and save favorites.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.biblialeve
+- [naptwo](https://nobodyworkshop.com/naptwo/): Adopt a sleepy cat and share a quiet nest.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.naptwo
+- [Bad Luck Express](https://nobodyworkshop.com/bad-luck-express/): Daily cards and small comforts with Little Hope.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.badluckexpress
+- [Misfortune Calendar: Bad Luck](https://nobodyworkshop.com/misfortune-calendar/): Daily bad-luck humor with Mochi, offline reading, and shareable moments.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.misfortunecalendar
+- [Wild Hunter: Deer Hunting](https://nobodyworkshop.com/wildhunter/): Deer-hunting missions with moving targets and timed challenges.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.wildhunter
+- [Still Here](https://nobodyworkshop.com/still-here/): A gentle daily journal with Mochi the cat.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.kyomo_ikiteru
+- [Payday Survival](https://nobodyworkshop.com/payday-survival/): Track expenses and forecast how long money may last until payday.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.salarydisappearing
+- [Breach Blitz](https://nobodyworkshop.com/breachblitz/): Dodge and battle through stages with automatic shooting.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.breachblitz
+- [Freeyo](https://nobodyworkshop.com/freeyo/): See who is free, ping a friend, and make a plan.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.projectlater
+- [Business Days: Date Calculator](https://nobodyworkshop.com/business-days/): Count working days or add and subtract workdays.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.businessdays
+- [Work Hours Calculator](https://nobodyworkshop.com/work-hours/): Calculate shift hours, breaks, regular pay, and overtime.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.workhours
+- [Product Photo Resizer](https://nobodyworkshop.com/photo-resizer/): Batch-resize photos and save JPG, PNG, or WebP.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.photoresizer
+- [Hidden Objects: Scavenger Rush](https://nobodyworkshop.com/scavenger-rush/): Search illustrated maps for hidden objects in several play modes.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.scavengerrush
+
+## Official sources
+
+- [Website home](https://nobodyworkshop.com/)
+- [Google Play developer profile](https://play.google.com/store/apps/developer?id=NobodyWorkshop)
+- [Sitemap](https://nobodyworkshop.com/sitemap.xml)
+- [Privacy information](https://nobodyworkshop.com/privacy/)
+- [Support](mailto:service@nobodyworkshop.com)
