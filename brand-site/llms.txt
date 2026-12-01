@@ -6,6 +6,8 @@ Base URL: https://nobodyworkshop.com/
 
 ## Product pages
 
+- [Spin Defense: Dawnwatch](https://nobodyworkshop.com/spin-defense-dawnwatch/): Spin reels, match hero lines, and defend a squad through roguelike battles; three offline campaign chapters and shareable Daily Challenge postcards. Google Play lists ads and simulated gambling; its current page shows 18+ (ratings may vary by region).
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.dawnwatch
 - [Tile Match: Cozy Cabin](https://nobodyworkshop.com/winter-atelier/): Triple-match tiles, uncover layered boards, and decorate a winter cabin.
   - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.winteratelier
 - [Real Boxing Champion](https://nobodyworkshop.com/real-boxing-champion/): Short 3D boxing rounds with jabs, counters, knockouts, and points.
