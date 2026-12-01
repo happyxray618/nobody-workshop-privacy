@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Two tactical choices · Spin Defense: Dawnwatch</title>
+  <meta name="description" content="Choose a crossbow formation for two Dawnwatch encounters, then see each tactic in real Android gameplay.">
+  <link rel="canonical" href="https://nobodyworkshop.com/spin-defense-dawnwatch/tactics/">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="tactics.css">
+  <script src="tactics.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="../../"><span class="brand-symbol" aria-hidden="true">nw</span>Nobody Workshop</a>
+    <a class="back" href="../">← Dawnwatch</a>
+  </header>
+  <main id="main" class="wrap tactics-page">
+    <div class="tactics-intro">
+      <h1>Pierce the shield or break the armor?</h1>
+      <p>Pick a crossbow formation for each encounter. The result reveals a clip from the Android game.</p>
+    </div>
+    <div class="tactics-grid">
+      <section class="tactic" aria-labelledby="shield-title" data-correct="horizontal">
+        <h2 id="shield-title">A shield guards the slinger</h2>
+        <p>The slinger is winding up behind the front line. Which formation can reach through the shield?</p>
+        <div class="tactic-options" aria-label="Crossbow formation" role="group">
+          <button type="button" aria-pressed="false" data-choice="horizontal">Horizontal line</button>
+          <button type="button" aria-pressed="false" data-choice="vertical">Vertical line</button>
+        </div>
+        <p class="tactic-hint" role="status"></p>
+        <div class="tactic-result" hidden>
+          <p><strong>Horizontal pierces shields.</strong> The bolt can reach an enemy behind the front line.</p>
+          <video controls playsinline preload="none" aria-label="Gameplay showing a horizontal shield-piercing attack" src="pierce.mp4"></video>
+        </div>
+      </section>
+      <section class="tactic" aria-labelledby="armor-title" data-correct="vertical">
+        <h2 id="armor-title">An armored captain approaches</h2>
+        <p>The captain's armor is still intact. Which formation can crack it before your next attack?</p>
+        <div class="tactic-options" aria-label="Crossbow formation" role="group">
+          <button type="button" aria-pressed="false" data-choice="horizontal">Horizontal line</button>
+          <button type="button" aria-pressed="false" data-choice="vertical">Vertical line</button>
+        </div>
+        <p class="tactic-hint" role="status"></p>
+        <div class="tactic-result" hidden>
+          <p><strong>Vertical breaks armor.</strong> Use it when a heavy target is absorbing your attacks.</p>
+          <video controls playsinline preload="none" aria-label="Gameplay showing a vertical armor-breaking attack" src="armor.mp4"></video>
+        </div>
+      </section>
+    </div>
+    <noscript><p>Enable JavaScript to try the choices, or watch <a class="text-link" href="https://www.youtube.com/shorts/G3nO7qeQElM">shield-piercing gameplay on YouTube</a>.</p></noscript>
+    <section class="product-bottom">
+      <h2>Play the full campaign</h2>
+      <p>Three offline chapters on Android. Free to play with ads.</p>
+      <a class="pill dark" href="https://play.google.com/store/apps/details?id=com.nobodyworkshop.dawnwatch&amp;utm_source=dawnwatch_site&amp;utm_campaign=tactics_preview">Get it on Google Play <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+</body>
+</html>
