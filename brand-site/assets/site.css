@@ -6,3 +6,8 @@
 @media(max-width:1000px) and (min-width:761px){.carousel-track{--visible:2}.carousel-track>.feature-card{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:760px){.carousel-toolbar{gap:12px}.carousel-toolbar p{font-size:11px;max-width:210px;line-height:1.6}.carousel-controls button{width:40px;height:40px}.carousel-track{--visible:1;gap:16px}.carousel-track>.feature-card{flex-basis:86%;display:block}.carousel-track .feature-image{height:320px}.carousel-track .feature-image .shot{height:295px;border-width:5px}.carousel-track .feature-image .mini{width:56px;height:56px;right:18px;top:18px}.carousel-track .feature-image .open-circle{display:grid}.carousel-track .feature-text h3{font-size:21px}.carousel-track .feature-text p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.carousel-track{scroll-behavior:auto}}
+
+/* Keep landscape store screenshots readable at phone and desktop sizes. */
+.carousel-track .feature-image .shot.wide-shot{width:88%;height:auto;margin-bottom:28px;transform:rotate(var(--tilt,-5deg));}
+
+.release-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.release-grid article{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--white)}.release-grid time{color:var(--muted);font-size:.85rem}.release-grid h3{margin:8px 0}.release-grid p{line-height:1.5;margin:0 0 14px}.release-grid a{color:var(--green)}

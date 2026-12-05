@@ -6,3 +6,5 @@
 @media(max-width:1000px) and (min-width:761px){.carousel-track{--visible:2}.carousel-track>.feature-card{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:760px){.carousel-toolbar{gap:12px}.carousel-toolbar p{font-size:11px;max-width:210px;line-height:1.6}.carousel-controls button{width:40px;height:40px}.carousel-track{--visible:1;gap:16px}.carousel-track>.feature-card{flex-basis:86%;display:block}.carousel-track .feature-image{height:320px}.carousel-track .feature-image .shot{height:295px;border-width:5px}.carousel-track .feature-image .mini{width:56px;height:56px;right:18px;top:18px}.carousel-track .feature-image .open-circle{display:grid}.carousel-track .feature-text h3{font-size:21px}.carousel-track .feature-text p{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.carousel-track{scroll-behavior:auto}}
+
+.product-art.wide-art{flex-direction:column;align-items:center}.product-art.wide-art img{display:block;width:100%;max-width:100%;height:auto}

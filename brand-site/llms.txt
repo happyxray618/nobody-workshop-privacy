@@ -6,13 +6,16 @@ Base URL: https://nobodyworkshop.com/
 
 ## Product pages
 
+- [Zombie Shooter: Bellwatch](https://nobodyworkshop.com/bellwatch/): Follow a rescue route through nine single-player zombie missions and replay them for three stars.
+  - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.bellwatch
+
 - [Spin Defense: Dawnwatch](https://nobodyworkshop.com/spin-defense-dawnwatch/): Spin reels, match hero lines, and defend a squad through roguelike battles; three offline campaign chapters and shareable Daily Challenge postcards. Google Play lists ads and simulated gambling; its current page shows 18+ (ratings may vary by region).
   - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.dawnwatch
 - [Tile Match: Cozy Cabin](https://nobodyworkshop.com/winter-atelier/): Triple-match tiles, uncover layered boards, and decorate a winter cabin.
   - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.winteratelier
-- [Real Boxing Champion](https://nobodyworkshop.com/real-boxing-champion/): Short 3D boxing rounds with jabs, counters, knockouts, and points.
+- [Real Boxing Champion](https://nobodyworkshop.com/real-boxing-champion/): Fight 24 career bouts across four arenas, train your boxer, and rise through six ranks.
   - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.realboxingchampion
-- [Quiet Pour](https://nobodyworkshop.com/quietpour/): Relaxed water-sort puzzles with 1,200 offline levels.
+- [Water Sort: Pour & Paint](https://nobodyworkshop.com/quietpour/): Solve 1,200 water sort puzzles, earn paint, and color five pictures.
   - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.quietpour
 - [Arrow Puzzle: Glideglyph](https://nobodyworkshop.com/glideglyph/): Tap arrows in order to clear a path and empty the board.
   - Google Play: https://play.google.com/store/apps/details?id=com.nobodyworkshop.glideglyph
